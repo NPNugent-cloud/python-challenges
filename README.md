@@ -19,3 +19,7 @@ python3 bmi_calculator.py 1.75 82
 - Uses command-line arguments
 - Includes error handling
 - Uses Python modules
+
+## Development
+
+Built while learning Python, Git, and GitHub.
